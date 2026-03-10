@@ -1,0 +1,119 @@
+-------------------------------------------------------------------------------
+Test set: cp2025.CorrectnessTests
+-------------------------------------------------------------------------------
+Tests run: 27, Failures: 13, Errors: 0, Skipped: 0, Time elapsed: 0.714 s <<< FAILURE! -- in cp2025.CorrectnessTests
+cp2025.CorrectnessTests.testBasic -- Time elapsed: 0.405 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Derivation was interrupted
+	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:42)
+	at org.junit.jupiter.api.Assertions.fail(Assertions.java:143)
+	at cp2025.CorrectnessTests.checkDeriver(CorrectnessTests.java:103)
+	at cp2025.CorrectnessTests.testBasic(CorrectnessTests.java:32)
+
+cp2025.CorrectnessTests.testFiles(String, String)[8] -- Time elapsed: 0.008 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <[true, false, true, false]> but was: <[true, true, true, true]>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:158)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:139)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:201)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:184)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:179)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1188)
+	at cp2025.CorrectnessTests.checkDeriver(CorrectnessTests.java:101)
+	at cp2025.CorrectnessTests.testFiles(CorrectnessTests.java:63)
+
+cp2025.CorrectnessTests.testFiles(String, String)[9] -- Time elapsed: 0.010 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <[false, false, true, true]> but was: <[true, true, true, true]>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:158)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:139)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:201)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:184)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:179)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1188)
+	at cp2025.CorrectnessTests.checkDeriver(CorrectnessTests.java:101)
+	at cp2025.CorrectnessTests.testFiles(CorrectnessTests.java:63)
+
+cp2025.CorrectnessTests.testFiles(String, String)[10] -- Time elapsed: 0.005 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <[false, true, false, false]> but was: <[true, true, true, true]>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:158)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:139)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:201)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:184)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:179)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1188)
+	at cp2025.CorrectnessTests.checkDeriver(CorrectnessTests.java:101)
+	at cp2025.CorrectnessTests.testFiles(CorrectnessTests.java:63)
+
+cp2025.CorrectnessTests.testFiles(String, String)[12] -- Time elapsed: 0.005 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <[false]> but was: <[true]>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:158)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:139)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:201)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:184)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:179)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1188)
+	at cp2025.CorrectnessTests.checkDeriver(CorrectnessTests.java:101)
+	at cp2025.CorrectnessTests.testFiles(CorrectnessTests.java:63)
+
+cp2025.CorrectnessTests.testFiles(String, String)[13] -- Time elapsed: 0.004 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Derivation was interrupted
+	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:42)
+	at org.junit.jupiter.api.Assertions.fail(Assertions.java:143)
+	at cp2025.CorrectnessTests.checkDeriver(CorrectnessTests.java:103)
+	at cp2025.CorrectnessTests.testFiles(CorrectnessTests.java:63)
+
+cp2025.CorrectnessTests.testFiles(String, String)[14] -- Time elapsed: 0.010 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <[true]> but was: <[false]>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:158)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:139)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:201)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:184)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:179)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1188)
+	at cp2025.CorrectnessTests.checkDeriver(CorrectnessTests.java:101)
+	at cp2025.CorrectnessTests.testFiles(CorrectnessTests.java:63)
+
+cp2025.CorrectnessTests.testFiles(String, String)[16] -- Time elapsed: 0.005 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <[true]> but was: <[false]>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:158)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:139)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:201)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:184)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:179)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1188)
+	at cp2025.CorrectnessTests.checkDeriver(CorrectnessTests.java:101)
+	at cp2025.CorrectnessTests.testFiles(CorrectnessTests.java:63)
+
+cp2025.CorrectnessTests.testFiles(String, String)[18] -- Time elapsed: 0.007 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Derivation was interrupted
+	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:42)
+	at org.junit.jupiter.api.Assertions.fail(Assertions.java:143)
+	at cp2025.CorrectnessTests.checkDeriver(CorrectnessTests.java:103)
+	at cp2025.CorrectnessTests.testFiles(CorrectnessTests.java:63)
+
+cp2025.CorrectnessTests.testFiles(String, String)[20] -- Time elapsed: 0.010 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Derivation was interrupted
+	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:42)
+	at org.junit.jupiter.api.Assertions.fail(Assertions.java:143)
+	at cp2025.CorrectnessTests.checkDeriver(CorrectnessTests.java:103)
+	at cp2025.CorrectnessTests.testFiles(CorrectnessTests.java:63)
+
+cp2025.CorrectnessTests.testFiles(String, String)[24] -- Time elapsed: 0.006 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Derivation was interrupted
+	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:42)
+	at org.junit.jupiter.api.Assertions.fail(Assertions.java:143)
+	at cp2025.CorrectnessTests.checkDeriver(CorrectnessTests.java:103)
+	at cp2025.CorrectnessTests.testFiles(CorrectnessTests.java:63)
+
+cp2025.CorrectnessTests.testBasicReachability -- Time elapsed: 0.003 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Derivation was interrupted
+	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:42)
+	at org.junit.jupiter.api.Assertions.fail(Assertions.java:143)
+	at cp2025.CorrectnessTests.checkDeriver(CorrectnessTests.java:103)
+	at cp2025.CorrectnessTests.testBasicReachability(CorrectnessTests.java:77)
+
+cp2025.CorrectnessTests.testBasicTransitivity -- Time elapsed: 0.004 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Derivation was interrupted
+	at org.junit.jupiter.api.AssertionUtils.fail(AssertionUtils.java:42)
+	at org.junit.jupiter.api.Assertions.fail(Assertions.java:143)
+	at cp2025.CorrectnessTests.checkDeriver(CorrectnessTests.java:103)
+	at cp2025.CorrectnessTests.testBasicTransitivity(CorrectnessTests.java:92)
+

@@ -1,0 +1,1 @@
+/usr/bin/cc -O3 -DNDEBUG -pthread -Wl,--dependency-file=CMakeFiles/demo.dir/link.d CMakeFiles/demo.dir/main.c.o -o demo  ../common/liberr.a ../plant/libplant.a ../common/liberr.a

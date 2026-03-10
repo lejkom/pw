@@ -1,0 +1,2 @@
+/usr/bin/ar qc libplant.a CMakeFiles/plant.dir/solution.c.o
+/usr/bin/ranlib libplant.a

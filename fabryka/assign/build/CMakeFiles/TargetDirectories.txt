@@ -1,0 +1,11 @@
+/home/students/inf/m/ml469905/Pulpit/pw/fabryka/assign/build/CMakeFiles/edit_cache.dir
+/home/students/inf/m/ml469905/Pulpit/pw/fabryka/assign/build/CMakeFiles/rebuild_cache.dir
+/home/students/inf/m/ml469905/Pulpit/pw/fabryka/assign/build/common/CMakeFiles/err.dir
+/home/students/inf/m/ml469905/Pulpit/pw/fabryka/assign/build/common/CMakeFiles/edit_cache.dir
+/home/students/inf/m/ml469905/Pulpit/pw/fabryka/assign/build/common/CMakeFiles/rebuild_cache.dir
+/home/students/inf/m/ml469905/Pulpit/pw/fabryka/assign/build/demo/CMakeFiles/demo.dir
+/home/students/inf/m/ml469905/Pulpit/pw/fabryka/assign/build/demo/CMakeFiles/edit_cache.dir
+/home/students/inf/m/ml469905/Pulpit/pw/fabryka/assign/build/demo/CMakeFiles/rebuild_cache.dir
+/home/students/inf/m/ml469905/Pulpit/pw/fabryka/assign/build/plant/CMakeFiles/plant.dir
+/home/students/inf/m/ml469905/Pulpit/pw/fabryka/assign/build/plant/CMakeFiles/edit_cache.dir
+/home/students/inf/m/ml469905/Pulpit/pw/fabryka/assign/build/plant/CMakeFiles/rebuild_cache.dir
